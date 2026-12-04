@@ -1,10 +1,10 @@
 # Backlog mestre — evolução do portfólio QA/IA
 
-Fonte: planejamento consolidado P0–P3 recuperado dos prints da conversa sobre a vaga CI&T de Analista de Automação e IA Sênior. Os IDs são de planejamento, não números de PR. Preservar os 24 itens e suas prioridades. Revisão GitHub: 03/12/2026.
+Fonte: planejamento consolidado P0–P3 recuperado dos prints da conversa sobre a vaga CI&T de Analista de Automação e IA Sênior. Os IDs são de planejamento, não números de PR. Preservar os 24 itens e suas prioridades. Revisão GitHub: 04/12/2026.
 
 ## Estado da revisão
 
-5 itens com merge confirmado; 1 PR aberto com CI aprovado; 18 itens sem entrega integral confirmada (incluindo P2-07). Isso não significa que os 18 precisem de PR novo: auditar código, branches e evidências antes de implementar. Integrações reais e benchmarks reais são validações distintas dos mocks e do merge.
+7 itens P2 com merge confirmado; 17 itens P0/P1/P3 em reconciliação. Isso não significa que os 17 precisem de PR novo: auditar código, branches e evidências antes de implementar. Integrações reais e benchmarks reais são validações distintas dos mocks e do merge.
 
 ## AI Quality Engineering Lab (11 itens)
 
@@ -39,8 +39,8 @@ P2-01: reutilizar dataset, mesmos prompts/parâmetros/critérios, isolar falhas 
 | P1-01 | Orquestração de incidentes com n8n | Revisar; depende do fluxo de incidentes |
 | P1-02 | Integração REST com Jira para abertura e atualização de chamados | Revisar; matriz de rastreabilidade não é integração real |
 | P2-05 | Integração com ServiceNow em ambiente de desenvolvimento | Merge [#1](https://github.com/jaquelineleite/qa-data-quality-etl-engineering/pull/1); instância real não validada |
-| P2-06 | Geração inteligente de documentação de incidentes | [#2](https://github.com/jaquelineleite/qa-data-quality-etl-engineering/pull/2) aberto, CI success [47233402225](https://github.com/jaquelineleite/qa-data-quality-etl-engineering/actions/runs/47233402225); aguarda aprovação; classificador simulado não comprova LLM real |
-| P2-07 | Política de retry e backoff aplicada às integrações externas | Sem PR identificado; revisar antes de criar; evitar duplicidade de incidentes |
+| P2-06 | Geração inteligente de documentação de incidentes | [#2](https://github.com/jaquelineleite/qa-data-quality-etl-engineering/pull/2) incorporado à main, CI success [47233402225](https://github.com/jaquelineleite/qa-data-quality-etl-engineering/actions/runs/47233402225); classificador simulado não comprova LLM real |
+| P2-07 | Política de retry e backoff aplicada às integrações externas | Merge [#3](https://github.com/jaquelineleite/qa-data-quality-etl-engineering/pull/3), CI [#25](https://github.com/jaquelineleite/qa-data-quality-etl-engineering/actions/runs/47299430586) aprovado; retry GET apenas, sem retry POST; instância real pendente |
 | P3-02 | Runbook operacional e procedimentos de recuperação de incidentes | Revisar após fluxo operacional |
 
 ## Banking App Mock Compose (2 itens)
@@ -60,4 +60,4 @@ P2-01: reutilizar dataset, mesmos prompts/parâmetros/critérios, isolar falhas 
 
 ## Ordem e regras
 
-Concluir revisão do P2-06 e P2-07 conforme sequência autorizada; depois reconciliar P0, P1 e P3 por prioridade e dependências. P0 = obrigatórios; P1 = diferenciais; P2 = maturidade; P3 = governança. Não refazer FastAPI, REST, idempotência, contratos, secrets, Security Gate, MCP, Golden Dataset, prompts, testes integrados, métricas de qualidade, CI/CD, PostgreSQL, Kafka ou frameworks já existentes. Estimativa histórica: 71–112h (P0 26–41h; P1 17–28h; P2 21–32h; P3 7–11h), não estimativa restante.
+Etapa P2 incorporada à main; reconciliar P0, P1 e P3 por prioridade e dependências. P0 = obrigatórios; P1 = diferenciais; P2 = maturidade; P3 = governança. Não refazer FastAPI, REST, idempotência, contratos, secrets, Security Gate, MCP, Golden Dataset, prompts, testes integrados, métricas de qualidade, CI/CD, PostgreSQL, Kafka ou frameworks já existentes. Estimativa histórica: 71–112h (P0 26–41h; P1 17–28h; P2 21–32h; P3 7–11h), não estimativa restante.
