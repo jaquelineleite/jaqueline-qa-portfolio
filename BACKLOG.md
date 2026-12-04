@@ -4,7 +4,7 @@ Fonte: planejamento consolidado P0–P3 recuperado dos prints da conversa sobre 
 
 ## Estado da revisão
 
-7 itens P2 com merge confirmado; 17 itens P0/P1/P3 em reconciliação. Isso não significa que os 17 precisem de PR novo: auditar código, branches e evidências antes de implementar. Integrações reais e benchmarks reais são validações distintas dos mocks e do merge.
+8 itens com merge confirmado (7 P2 e P0-01); P0-02 aberto com CI aprovado; 15 demais itens em reconciliação. Isso não significa que os 15 precisem de PR novo: auditar código, branches e evidências antes de implementar. Integrações reais e benchmarks reais são validações distintas dos mocks e do merge.
 
 ## AI Quality Engineering Lab (11 itens)
 
@@ -32,8 +32,8 @@ P2-01: reutilizar dataset, mesmos prompts/parâmetros/critérios, isolar falhas 
 
 | ID | Escopo original | Estado / evidência |
 |---|---|---|
-| P0-01 | Mapeamento Lean — AS-IS, TO-BE e identificação de desperdícios | Revisar documentação existente |
-| P0-02 | Automação do gerenciamento de incidentes com Python | Revisar fluxo completo; ServiceNow e documentação são partes, não equivalência integral |
+| P0-01 | Mapeamento Lean — AS-IS, TO-BE e identificação de desperdícios | Merge [#4](https://github.com/jaquelineleite/qa-data-quality-etl-engineering/pull/4); CI #27 aprovado; TO-BE proposto, ganhos não medidos |
+| P0-02 | Automação do gerenciamento de incidentes com Python | PR [#5](https://github.com/jaquelineleite/qa-data-quality-etl-engineering/pull/5) aberto; [CI #29 aprovado](https://github.com/jaquelineleite/qa-data-quality-etl-engineering/actions/runs/47388806423); aguarda autorização de merge; revisão por digest não autentica revisor |
 | P0-03 | Recebimento e processamento de incidentes por webhooks | Revisar entrada, validação e encaminhamento |
 | P0-04 | Métricas de eficiência operacional e testes do novo fluxo | Revisar; métricas de qualidade de dados não equivalem a eficiência operacional |
 | P1-01 | Orquestração de incidentes com n8n | Revisar; depende do fluxo de incidentes |
